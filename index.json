@@ -1,7 +1,7 @@
 {
   "store": "McOS Store",
   "format": 1,
-  "updated": "2026-11-23",
+  "updated": "2026-11-29",
   "apps": [
     {
       "id": "mauvecore.browser",
@@ -41,6 +41,20 @@
       "added": "2026-11-23",
       "updated": "2026-11-23",
       "whatsnew": "Adds a screenshot to its Store page."
+    },
+    {
+      "id": "mauvecore.sm64",
+      "name": "Super Mario 64 (your own ROM)",
+      "version": "1.0",
+      "publisher": "MauveCore",
+      "category": "Games",
+      "type": "window",
+      "about": "Super Mario 64 running on McOS. Bring your own US ROM (baserom.us.z64): it finds it in Downloads, Documents, Desktop, the shared folder or a USB stick, or asks you to pick it. No game data is included.",
+      "file": "apps/mauvecore.sm64/mauvecore.sm64-1.0.mca",
+      "size": 3129515,
+      "sha256": "9da3e07f8aeee5bb459ba478d40a591260f3fa1c9f4b5650969f0ad348ddf4ca",
+      "added": "2026-11-29",
+      "updated": "2026-11-29"
     }
   ]
 }
